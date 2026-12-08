@@ -1,4 +1,4 @@
-
+<b> Facial recognition system </b>
 ## Features
 
 | | Screen | What you can do |
@@ -69,7 +69,6 @@ No face recognition system is 100% accurate. The thresholds were checked on only
 - A photo may fool it, because there is no live-person check.
 - Clear glasses, caps and hair over the forehead are not detected.
 - Twins and look-alikes may show as uncertain.
-- Names accept letters and spaces only.
 
 ## Your data
 
