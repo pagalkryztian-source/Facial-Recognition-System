@@ -1,16 +1,3 @@
-<div align="center">
-
-<img src="assets/logo.png" alt="Universidad de Dagupan logo" width="120">
-
-# CAMPUS ID
-
-**Local facial recognition for the Universidad de Dagupan**
-
-No server • No cloud • No internet needed while running
-
-</div>
-
----
 
 ## Features
 
