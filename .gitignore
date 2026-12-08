@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+database/*.db
+database/*.key
+database/*.bin
+database/*.bak
+*.cid
+backup*/
+*.zip

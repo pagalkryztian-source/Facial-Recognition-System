@@ -1,0 +1,8 @@
+# Versions this project was built and tested with (Python 3.12). Newer minor versions should work.
+PySide6>=6.6
+opencv-python-headless>=4.8   # headless build: the regular one ships Qt plugins that clash with PySide6
+insightface>=0.7.3
+onnxruntime>=1.16
+cryptography>=41
+numpy>=1.26
+pytest>=8                     # only needed to run the tests
